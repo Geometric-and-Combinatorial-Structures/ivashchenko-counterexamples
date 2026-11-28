@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Counterexamples to Ivashchenko's conjectures: computer verification"
+authors:
+  - family-names: "Frías-Armenta"
+    given-names: "Martín-Eduardo"
+    affiliation: "Universidad de Sonora"
+license: BSD-3-Clause

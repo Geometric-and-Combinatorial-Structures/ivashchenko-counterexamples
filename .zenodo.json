@@ -1,0 +1,11 @@
+{
+  "title": "Counterexamples to Ivashchenko's conjectures: computer verification",
+  "upload_type": "software",
+  "description": "Computer verification of the counterexamples in the paper <em>Counterexamples to the three remaining conjectures on Ivashchenko's I-contractible graphs</em>. Python scripts and data; every statement the paper attributes to a computer is checked here.",
+  "creators": [
+    {"name": "Frías-Armenta, Martín-Eduardo", "affiliation": "Universidad de Sonora", "orcid": "0000-0002-7687-1270"}
+  ],
+  "license": "BSD-3-Clause",
+  "access_right": "open",
+  "keywords": ["contractible transformations", "I-contractible graph", "clique complex", "simple homotopy"]
+}

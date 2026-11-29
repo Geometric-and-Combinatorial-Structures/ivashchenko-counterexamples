@@ -1,8 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the accompanying paper."
+type: software
 title: "Counterexamples to Ivashchenko's conjectures: computer verification"
+abstract: "Computer verification of the counterexamples in the paper 'Counterexamples to the three remaining conjectures on Ivashchenko's I-contractible graphs'."
 authors:
   - family-names: "Frías-Armenta"
     given-names: "Martín-Eduardo"
     affiliation: "Universidad de Sonora"
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/ivashchenko-counterexamples"
 license: BSD-3-Clause
+keywords:
+  - contractible transformations
+  - I-contractible graph
+  - clique complex
+  - simple homotopy
+preferred-citation:
+  type: article
+  title: "Counterexamples to the three remaining conjectures on Ivashchenko's I-contractible graphs"
+  authors:
+    - family-names: "Frías-Armenta"
+      given-names: "Martín-Eduardo"
+  year: 2026
+  journal: "submitted"

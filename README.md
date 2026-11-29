@@ -15,7 +15,7 @@ Every statement the paper attributes to a computer is checked here.
 ## Usage
 
 ```
-git clone <repository URL>
+git clone https://github.com/Geometric-and-Combinatorial-Structures/ivashchenko-counterexamples.git
 cd ivashchenko-counterexamples
 pip install -r requirements.txt   # only needed for check_small_graphs.py
 python3 run_all.py               # everything (about 4 minutes)
@@ -27,6 +27,7 @@ check passes.
 
 | Script | Paper | What it checks |
 |---|---|---|
+| `check_heart_GG.py` | Remark 1.6 | The heart graph of Frías-Armenta (13 vertices) and the graph of Ghosh and Ghosh (11 vertices): the number of gluable pairs (25 of 42 and 8 of 24), none of them at vertex 1; 42 and 24 successive I4 gluings are legal and end in K(13) and K(11). |
 | `check_presentation_graphs.py` | Lemma 4.1 | Rebuilds Gamma(P_T) and Gamma(P_I) from the presentations; they equal the stored graphs; the clique complex is exactly the subdivided presentation complex; vertex, edge and triangle counts. |
 | `check_GT.py` | Theorem 5.1, Appendix | N(v) is an induced 4-cycle; f-vector and integral homology of Delta(G_T); the 82 moves of the Appendix are legal and end in a cone; Delta(G_T - v) has the homology of a circle; a flat S_3 connection with non-commuting holonomies. |
 | `check_K0_G0.py` | Lemma 6.1, Theorem 6.3 | f-vectors and integral homology of Delta(K0) and Delta(G0); a flat A_5 connection on K0 with nontrivial holonomy; G0 - v is a cone. |
@@ -55,6 +56,15 @@ check passes.
 integers; `names` gives their labels in the paper (`x1` = x_1, `r0q5` = q_5, `r1q5` = t_5, `r0c` = c,
 `r1c` = d). The file also holds the presentations, the permutation labellings and the move sequences.
 
+The heart graph and the graph of Ghosh and Ghosh are stored inside `check_heart_GG.py`; their edge lists were
+transcribed from the figures of the original papers.
+
+## Figures
+
+`figures/` holds GeoGebra files for the figures of the paper: `trebol_desplegado.ggb` and `K0_desplegado.ggb`
+reproduce Figures 1 and 2 (the disks of the relators); `trebol_grafica.ggb`, `G0_grafica.ggb` and
+`Gprima_grafica.ggb` contain the graphs G_T, G0 and G' with every vertex drawn once.
+
 ## License
 
-BSD 3-Clause License; see `LICENSE`.
+BSD 3-Clause License; see `LICENSE`. It covers the code, the data and the figures.

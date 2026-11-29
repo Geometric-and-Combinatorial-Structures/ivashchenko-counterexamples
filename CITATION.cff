@@ -6,8 +6,9 @@ abstract: "Computer verification of the counterexamples in the paper 'Counterexa
 authors:
   - family-names: "Frías-Armenta"
     given-names: "Martín-Eduardo"
+    orcid: "https://orcid.org/0000-0002-7687-1270"
     affiliation: "Universidad de Sonora"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-28
 repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/ivashchenko-counterexamples"
 license: BSD-3-Clause
@@ -22,5 +23,6 @@ preferred-citation:
   authors:
     - family-names: "Frías-Armenta"
       given-names: "Martín-Eduardo"
+      orcid: "https://orcid.org/0000-0002-7687-1270"
   year: 2026
   journal: "submitted"
